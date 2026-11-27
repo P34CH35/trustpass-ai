@@ -1,22 +1,36 @@
 # TrustPass AI
 
-Explainable Trust Score for Small Businesses in South Africa.
+**Built for SLAY HACKS 2026 by Liyema Kula**
 
-Spaza shops, vendors & stokvels have no credit history, so they get rejected for credit. TrustPass AI gives them a fair, explainable score.
+Spaza shops in South Africa can't get loans because banks say they have "no credit history."
 
-## How it works
-Input: monthly income, payment history, months in business, business type
-Output: Trust Score (0-100) + AI Explanation + 3 Steps to Improve
+But they DO have history. Just not the kind banks look at.
 
-## Run it
-python app.py
+TrustPass AI builds a Trust Score from real shop behaviour - supplier payments, customer loyalty, and daily sales consistency - so a spaza owner can prove she is trustworthy.
 
-## Example
-Lee Spaza - R9000 income, 11/12 on-time payments, 14 months
-Score: 87/100 - LOW RISK - Excellent
+## The Problem
 
-## Built With
-Python
+- Over 100,000 spaza shops operate in South Africa
+- Most are cash-based and unbanked
+- Banks reject them for having no formal credit score
+- Result: No loan, no stock, no growth
 
-## Built for SLAY HACKS 2026
-By Liyema Kula, University of Fort Hare
+## How It Works
+
+TrustPass AI calculates a Trust Score out of 100 using 3 signals:
+
+1.  **Supplier Payment History (40%)** - Does she pay her supplier on time?
+2.  **Customer Loyalty (35%)** - Do customers keep coming back?
+3.  **Sales Consistency (25%)** - Are her sales stable week to week?
+
+Then it explains the score in plain English, not bank jargon.
+
+Example:
+> **Lee Spaza - Trust Score: 87 / 100**
+> Strong trust. Pays supplier on time, loyal customers, consistent sales.
+> Recommendation: Approve for micro-loan.
+
+## How To Run
+
+```bash
+python main.py
