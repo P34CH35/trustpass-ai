@@ -102,7 +102,7 @@ if __name__ == "__main__":
         months_in_business=14,
         business_type="spaza"
     )
-    print(f"Score: {score}/100")
+    print(f"Score: {score}/100 - Lee Spaza")
     print(f"Risk: {risk}")
     print(f"Explanation: {exp}")
     print("How to improve:")
@@ -113,8 +113,29 @@ if __name__ == "__main__":
 
     # Test 2 - New business
     score2, risk2, exp2, steps2 = calculate_trust_score(3500, 2, 3, 2, "vendor")
-    print(f"Score: {score2}/100")
+    print(f"Score: {score2}/100 - Unknown Spaza Shop")
     print(f"Risk: {risk2}")
     print(f"Explanation: {exp2}")
     for i, s in enumerate(steps2, 1):
         print(f"  {i}. {s}")
+
+        print("\n---\n")
+
+    # Test 3 - Medium business - Mama's Kitchen
+    score3, risk3, exp3, steps3 = calculate_trust_score(4500, 6, 10, 7, "spaza")
+    print(f"Score: {score3}/100 - Mama's Kitchen")
+    print(f"Risk: {risk3}")
+    print(f"Explanation: {exp3}")
+    for i, s in enumerate(steps3, 1):
+        print(f"  {i}. {s}")
+
+    print("\n---\n")
+
+    # Test 4 - Low business - Thabo's Corner
+    score4, risk4, exp4, steps4 = calculate_trust_score(1800, 3, 8, 4, "tuckshop")
+    print(f"Score: {score4}/100 - Thabo's Corner")
+    print(f"Risk: {risk4}")
+    print(f"Explanation: {exp4}")
+    for i, s in enumerate(steps4, 1):
+        print(f"  {i}. {s}")
+    
